@@ -1,0 +1,52 @@
+{
+  "project_name": "نظام إدارة مستودعات مع خاصية تحديد الموقع",
+  "project_type": "warehouse_management",
+  "color_palette": "indigo-500 and gray-300",
+  "modules": [
+    "products",
+    "warehouses",
+    "shipments"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_warehouses",
+    "list_products",
+    "list_shipments",
+    "create_product",
+    "create_warehouse",
+    "create_shipment"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_warehouses",
+      "list_products",
+      "list_shipments",
+      "create_product",
+      "create_warehouse",
+      "create_shipment"
+    ],
+    "admin": [
+      "index",
+      "list_warehouses",
+      "list_products",
+      "list_shipments",
+      "create_product",
+      "create_warehouse",
+      "create_shipment",
+      "edit_product",
+      "edit_warehouse",
+      "edit_shipment",
+      "delete_product",
+      "delete_warehouse",
+      "delete_shipment"
+    ]
+  }
+}
